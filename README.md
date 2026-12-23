@@ -219,3 +219,7 @@ task dependencies and resources.
   url           = {https://arxiv.org/abs/2609.37221}
 }
 ```
+
+## License
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies to original contributions in this repository that Chenxing Wei owns or is authorized to license. Third-party code, benchmarks, and datasets retain their original terms and notices.
